@@ -1,0 +1,1 @@
+"""Accident analysis MVP package."""

@@ -1,0 +1,15 @@
+accident_date,severity,location,time,lat,lng,weather_condition,road_type,vehicle_category,injury_count,deaths
+2024-01-03,fatal,MG Road,18:30,12.975,77.606,Rain,Urban Road,Car,3,1
+2024-01-05,minor,Old Airport Road,08:15,12.954,77.665,Clear,Highway,Bike,1,0
+2024-01-12,serious,Whitefield Main Road,20:10,12.969,77.749,Fog,Urban Road,Truck,2,0
+2024-02-02,moderate,Electronic City Flyover,09:00,12.845,77.660,Clear,Flyover,Car,2,0
+2024-02-08,minor,MG Road,22:05,12.975,77.606,Rain,Urban Road,Bike,1,0
+2024-02-15,fatal,Tumkur Road,06:40,13.032,77.518,Clear,Highway,Truck,4,2
+2024-03-01,serious,Outer Ring Road,17:50,12.935,77.695,Cloudy,Expressway,Car,2,0
+2024-03-06,minor,Indiranagar 100 Feet Road,14:20,12.971,77.641,Clear,Urban Road,Auto,1,0
+2024-03-19,major,Silk Board Junction,19:15,12.917,77.623,Rain,Junction,Bus,5,1
+2024-03-19,major,Silk Board Junction,19:15,12.917,77.623,Rain,Junction,Bus,5,1
+bad-date,minor,Hebbal Flyover,07:45,13.035,77.597,Clear,Flyover,Car,1,0
+2024-04-04,minor,,11:10,12.989,77.594,Clear,Urban Road,Scooter,1,0
+2024-04-14,low,Yeshwanthpur Circle,23:30,13.023,77.553,Clear,Junction,Bike,1,0
+2024-04-27,high,KR Puram Bridge,05:50,13.008,77.696,Mist,Bridge,Truck,3,1
